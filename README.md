@@ -1,3 +1,4 @@
+![Mitrajit Guha](Mitrajit Guha AI Network Banner.png)
 # Hey, I'm Mitrajit Guha 👋
 
 ### Exploring AI. Building things. Turning ideas into working applications.

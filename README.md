@@ -74,7 +74,6 @@ I'm particularly interested in:
 
 I believe the interesting part of AI isn't just building models — it's understanding their limitations and figuring out how to make them genuinely useful.
 
----
 
 ---
 
